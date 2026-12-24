@@ -1,0 +1,533 @@
+[
+  {
+    "id": "00-profile-picture-flagggallery",
+    "src": "assets/art/00-profile-picture-flagggallery.webp",
+    "thumb": "assets/thumbs/00-profile-picture-flagggallery.webp",
+    "width": 1080,
+    "height": 1080,
+    "full_w": 1080,
+    "full_h": 1080
+  },
+  {
+    "id": "01-clint-eastwood-faces-portrait",
+    "src": "assets/art/01-clint-eastwood-faces-portrait.webp",
+    "thumb": "assets/thumbs/01-clint-eastwood-faces-portrait.webp",
+    "width": 3000,
+    "height": 2265,
+    "full_w": 1800,
+    "full_h": 1359
+  },
+  {
+    "id": "02-vienna-city-hall-sketch",
+    "src": "assets/art/02-vienna-city-hall-sketch.webp",
+    "thumb": "assets/thumbs/02-vienna-city-hall-sketch.webp",
+    "width": 2888,
+    "height": 3000,
+    "full_w": 1733,
+    "full_h": 1800
+  },
+  {
+    "id": "03-venice-sketchbook-spread",
+    "src": "assets/art/03-venice-sketchbook-spread.webp",
+    "thumb": "assets/thumbs/03-venice-sketchbook-spread.webp",
+    "width": 1712,
+    "height": 912,
+    "full_w": 1712,
+    "full_h": 912
+  },
+  {
+    "id": "04-uss-arizona-memorial-pearl-harbor",
+    "src": "assets/art/04-uss-arizona-memorial-pearl-harbor.webp",
+    "thumb": "assets/thumbs/04-uss-arizona-memorial-pearl-harbor.webp",
+    "width": 3000,
+    "height": 2250,
+    "full_w": 1800,
+    "full_h": 1350
+  },
+  {
+    "id": "05-mandeville-marina-pen-and-ink",
+    "src": "assets/art/05-mandeville-marina-pen-and-ink.webp",
+    "thumb": "assets/thumbs/05-mandeville-marina-pen-and-ink.webp",
+    "width": 3000,
+    "height": 2248,
+    "full_w": 1800,
+    "full_h": 1349
+  },
+  {
+    "id": "06-mandeville-marina-boats-with-lighthouse",
+    "src": "assets/art/06-mandeville-marina-boats-with-lighthouse.webp",
+    "thumb": "assets/thumbs/06-mandeville-marina-boats-with-lighthouse.webp",
+    "width": 3000,
+    "height": 2248,
+    "full_w": 1800,
+    "full_h": 1349
+  },
+  {
+    "id": "07-emerald-seas-mandeville-marina",
+    "src": "assets/art/07-emerald-seas-mandeville-marina.webp",
+    "thumb": "assets/thumbs/07-emerald-seas-mandeville-marina.webp",
+    "width": 3000,
+    "height": 2247,
+    "full_w": 1800,
+    "full_h": 1348
+  },
+  {
+    "id": "08-pompeii-basilica",
+    "src": "assets/art/08-pompeii-basilica.webp",
+    "thumb": "assets/thumbs/08-pompeii-basilica.webp",
+    "width": 3000,
+    "height": 2250,
+    "full_w": 1800,
+    "full_h": 1350
+  },
+  {
+    "id": "09-pines-and-palms-framed-landscape",
+    "src": "assets/art/09-pines-and-palms-framed-landscape.webp",
+    "thumb": "assets/thumbs/09-pines-and-palms-framed-landscape.webp",
+    "width": 3000,
+    "height": 2250,
+    "full_w": 1800,
+    "full_h": 1350
+  },
+  {
+    "id": "10-pines-and-palms-framed-water-tower",
+    "src": "assets/art/10-pines-and-palms-framed-water-tower.webp",
+    "thumb": "assets/thumbs/10-pines-and-palms-framed-water-tower.webp",
+    "width": 3000,
+    "height": 2249,
+    "full_w": 1800,
+    "full_h": 1349
+  },
+  {
+    "id": "11-chris-with-artist-friend-framed-painting",
+    "src": "assets/art/11-chris-with-artist-friend-framed-painting.webp",
+    "thumb": "assets/thumbs/11-chris-with-artist-friend-framed-painting.webp",
+    "width": 3000,
+    "height": 2250,
+    "full_w": 1800,
+    "full_h": 1350
+  },
+  {
+    "id": "12-pines-and-palms-paintout-group",
+    "src": "assets/art/12-pines-and-palms-paintout-group.webp",
+    "thumb": "assets/thumbs/12-pines-and-palms-paintout-group.webp",
+    "width": 3000,
+    "height": 2250,
+    "full_w": 1800,
+    "full_h": 1350
+  },
+  {
+    "id": "13-mayport-shrimp-boat",
+    "src": "assets/art/13-mayport-shrimp-boat.webp",
+    "thumb": "assets/thumbs/13-mayport-shrimp-boat.webp",
+    "width": 1216,
+    "height": 912,
+    "full_w": 1216,
+    "full_h": 912
+  },
+  {
+    "id": "14-metropolis-building-madrid-watercolor",
+    "src": "assets/art/14-metropolis-building-madrid-watercolor.webp",
+    "thumb": "assets/thumbs/14-metropolis-building-madrid-watercolor.webp",
+    "width": 2249,
+    "height": 3000,
+    "full_w": 1349,
+    "full_h": 1800
+  },
+  {
+    "id": "15-barn-sketches-sketchbook",
+    "src": "assets/art/15-barn-sketches-sketchbook.webp",
+    "thumb": "assets/thumbs/15-barn-sketches-sketchbook.webp",
+    "width": 3000,
+    "height": 2088,
+    "full_w": 1800,
+    "full_h": 1253
+  },
+  {
+    "id": "16-sydney-opera-house-and-tall-ship",
+    "src": "assets/art/16-sydney-opera-house-and-tall-ship.webp",
+    "thumb": "assets/thumbs/16-sydney-opera-house-and-tall-ship.webp",
+    "width": 3000,
+    "height": 2016,
+    "full_w": 1800,
+    "full_h": 1210
+  },
+  {
+    "id": "17-santa-maria-della-salute-venice-loose",
+    "src": "assets/art/17-santa-maria-della-salute-venice-loose.webp",
+    "thumb": "assets/thumbs/17-santa-maria-della-salute-venice-loose.webp",
+    "width": 2730,
+    "height": 1820,
+    "full_w": 1800,
+    "full_h": 1200
+  },
+  {
+    "id": "18-yellowstone-inn",
+    "src": "assets/art/18-yellowstone-inn.webp",
+    "thumb": "assets/thumbs/18-yellowstone-inn.webp",
+    "width": 3000,
+    "height": 2244,
+    "full_w": 1800,
+    "full_h": 1346
+  },
+  {
+    "id": "19-st-pauls-chapel-911-memorial",
+    "src": "assets/art/19-st-pauls-chapel-911-memorial.webp",
+    "thumb": "assets/thumbs/19-st-pauls-chapel-911-memorial.webp",
+    "width": 3000,
+    "height": 2064,
+    "full_w": 1800,
+    "full_h": 1238
+  },
+  {
+    "id": "20-atkinson-hall-lsu",
+    "src": "assets/art/20-atkinson-hall-lsu.webp",
+    "thumb": "assets/thumbs/20-atkinson-hall-lsu.webp",
+    "width": 2786,
+    "height": 2075,
+    "full_w": 1800,
+    "full_h": 1341
+  },
+  {
+    "id": "21-chris-speaking-lsu-sketch-bootcamp",
+    "src": "assets/art/21-chris-speaking-lsu-sketch-bootcamp.webp",
+    "thumb": "assets/thumbs/21-chris-speaking-lsu-sketch-bootcamp.webp",
+    "width": 2766,
+    "height": 2522,
+    "full_w": 1800,
+    "full_h": 1641
+  },
+  {
+    "id": "22-lsu-sketch-bootcamp-plein-air-group",
+    "src": "assets/art/22-lsu-sketch-bootcamp-plein-air-group.webp",
+    "thumb": "assets/thumbs/22-lsu-sketch-bootcamp-plein-air-group.webp",
+    "width": 3000,
+    "height": 2742,
+    "full_w": 1800,
+    "full_h": 1645
+  },
+  {
+    "id": "23-lsu-sketch-bootcamp-chris-with-colleague",
+    "src": "assets/art/23-lsu-sketch-bootcamp-chris-with-colleague.webp",
+    "thumb": "assets/thumbs/23-lsu-sketch-bootcamp-chris-with-colleague.webp",
+    "width": 3000,
+    "height": 2742,
+    "full_w": 1800,
+    "full_h": 1645
+  },
+  {
+    "id": "24-davinci-bic-pen-sketch",
+    "src": "assets/art/24-davinci-bic-pen-sketch.webp",
+    "thumb": "assets/thumbs/24-davinci-bic-pen-sketch.webp",
+    "width": 2250,
+    "height": 3000,
+    "full_w": 1350,
+    "full_h": 1800
+  },
+  {
+    "id": "25-mystic-seaport-sketch",
+    "src": "assets/art/25-mystic-seaport-sketch.webp",
+    "thumb": "assets/thumbs/25-mystic-seaport-sketch.webp",
+    "width": 3000,
+    "height": 2188,
+    "full_w": 1800,
+    "full_h": 1313
+  },
+  {
+    "id": "26-mystic-seaport-plein-air",
+    "src": "assets/art/26-mystic-seaport-plein-air.webp",
+    "thumb": "assets/thumbs/26-mystic-seaport-plein-air.webp",
+    "width": 2250,
+    "height": 3000,
+    "full_w": 1350,
+    "full_h": 1800
+  },
+  {
+    "id": "27-mystic-seaport-watercolor",
+    "src": "assets/art/27-mystic-seaport-watercolor.webp",
+    "thumb": "assets/thumbs/27-mystic-seaport-watercolor.webp",
+    "width": 3000,
+    "height": 2252,
+    "full_w": 1800,
+    "full_h": 1351
+  },
+  {
+    "id": "28-charles-w-morgan-mystic",
+    "src": "assets/art/28-charles-w-morgan-mystic.webp",
+    "thumb": "assets/thumbs/28-charles-w-morgan-mystic.webp",
+    "width": 3000,
+    "height": 2073,
+    "full_w": 1800,
+    "full_h": 1244
+  },
+  {
+    "id": "29-seen-better-days-tall-ship",
+    "src": "assets/art/29-seen-better-days-tall-ship.webp",
+    "thumb": "assets/thumbs/29-seen-better-days-tall-ship.webp",
+    "width": 1440,
+    "height": 1920,
+    "full_w": 1350,
+    "full_h": 1800
+  },
+  {
+    "id": "30-notre-dame-de-paris",
+    "src": "assets/art/30-notre-dame-de-paris.webp",
+    "thumb": "assets/thumbs/30-notre-dame-de-paris.webp",
+    "width": 2250,
+    "height": 3000,
+    "full_w": 1350,
+    "full_h": 1800
+  },
+  {
+    "id": "31-sarasota-bay",
+    "src": "assets/art/31-sarasota-bay.webp",
+    "thumb": "assets/thumbs/31-sarasota-bay.webp",
+    "width": 3000,
+    "height": 2196,
+    "full_w": 1800,
+    "full_h": 1318
+  },
+  {
+    "id": "32-well-grounded-stranded-sailboat",
+    "src": "assets/art/32-well-grounded-stranded-sailboat.webp",
+    "thumb": "assets/thumbs/32-well-grounded-stranded-sailboat.webp",
+    "width": 3000,
+    "height": 2177,
+    "full_w": 1800,
+    "full_h": 1306
+  },
+  {
+    "id": "33-santa-maria-della-salute-venice-watercolor",
+    "src": "assets/art/33-santa-maria-della-salute-venice-watercolor.webp",
+    "thumb": "assets/thumbs/33-santa-maria-della-salute-venice-watercolor.webp",
+    "width": 2250,
+    "height": 3000,
+    "full_w": 1350,
+    "full_h": 1800
+  },
+  {
+    "id": "34-lake-james-nc-shoreline",
+    "src": "assets/art/34-lake-james-nc-shoreline.webp",
+    "thumb": "assets/thumbs/34-lake-james-nc-shoreline.webp",
+    "width": 1440,
+    "height": 1080,
+    "full_w": 1440,
+    "full_h": 1080
+  },
+  {
+    "id": "35-chris-at-ortega-marina-with-sketch",
+    "src": "assets/art/35-chris-at-ortega-marina-with-sketch.webp",
+    "thumb": "assets/thumbs/35-chris-at-ortega-marina-with-sketch.webp",
+    "width": 1440,
+    "height": 1078,
+    "full_w": 1440,
+    "full_h": 1078
+  },
+  {
+    "id": "36-nature-at-its-best-cabin-plein-air",
+    "src": "assets/art/36-nature-at-its-best-cabin-plein-air.webp",
+    "thumb": "assets/thumbs/36-nature-at-its-best-cabin-plein-air.webp",
+    "width": 1440,
+    "height": 1048,
+    "full_w": 1440,
+    "full_h": 1048
+  },
+  {
+    "id": "37-trevi-fountain-rome",
+    "src": "assets/art/37-trevi-fountain-rome.webp",
+    "thumb": "assets/thumbs/37-trevi-fountain-rome.webp",
+    "width": 1440,
+    "height": 1080,
+    "full_w": 1440,
+    "full_h": 1080
+  },
+  {
+    "id": "38-chris-with-niece-and-fiance-trevi-fountain-gift",
+    "src": "assets/art/38-chris-with-niece-and-fiance-trevi-fountain-gift.webp",
+    "thumb": "assets/thumbs/38-chris-with-niece-and-fiance-trevi-fountain-gift.webp",
+    "width": 1440,
+    "height": 1085,
+    "full_w": 1440,
+    "full_h": 1085
+  },
+  {
+    "id": "39-flagg-watercolors-and-sketches-book-cover",
+    "src": "assets/art/39-flagg-watercolors-and-sketches-book-cover.webp",
+    "thumb": "assets/thumbs/39-flagg-watercolors-and-sketches-book-cover.webp",
+    "width": 1440,
+    "height": 1196,
+    "full_w": 1440,
+    "full_h": 1196
+  },
+  {
+    "id": "40-chris-with-wife-plein-air-award",
+    "src": "assets/art/40-chris-with-wife-plein-air-award.webp",
+    "thumb": "assets/thumbs/40-chris-with-wife-plein-air-award.webp",
+    "width": 1440,
+    "height": 1895,
+    "full_w": 1368,
+    "full_h": 1800
+  },
+  {
+    "id": "41-chris-gold-award-jws-spring-exhibition",
+    "src": "assets/art/41-chris-gold-award-jws-spring-exhibition.webp",
+    "thumb": "assets/thumbs/41-chris-gold-award-jws-spring-exhibition.webp",
+    "width": 1440,
+    "height": 1920,
+    "full_w": 1350,
+    "full_h": 1800
+  },
+  {
+    "id": "42-pablo-rivera-90th-birthday-portrait",
+    "src": "assets/art/42-pablo-rivera-90th-birthday-portrait.webp",
+    "thumb": "assets/thumbs/42-pablo-rivera-90th-birthday-portrait.webp",
+    "width": 1440,
+    "height": 1920,
+    "full_w": 1350,
+    "full_h": 1800
+  },
+  {
+    "id": "43-jfk-eternal-flame-arlington",
+    "src": "assets/art/43-jfk-eternal-flame-arlington.webp",
+    "thumb": "assets/thumbs/43-jfk-eternal-flame-arlington.webp",
+    "width": 1440,
+    "height": 1762,
+    "full_w": 1440,
+    "full_h": 1762
+  },
+  {
+    "id": "44-chris-at-jws-workshop-demo",
+    "src": "assets/art/44-chris-at-jws-workshop-demo.webp",
+    "thumb": "assets/thumbs/44-chris-at-jws-workshop-demo.webp",
+    "width": 1440,
+    "height": 1440,
+    "full_w": 1440,
+    "full_h": 1440
+  },
+  {
+    "id": "45-chris-workshop-demo-screen",
+    "src": "assets/art/45-chris-workshop-demo-screen.webp",
+    "thumb": "assets/thumbs/45-chris-workshop-demo-screen.webp",
+    "width": 1440,
+    "height": 1440,
+    "full_w": 1440,
+    "full_h": 1440
+  },
+  {
+    "id": "46-jane-goodall-faces-portrait",
+    "src": "assets/art/46-jane-goodall-faces-portrait.webp",
+    "thumb": "assets/thumbs/46-jane-goodall-faces-portrait.webp",
+    "width": 1440,
+    "height": 980,
+    "full_w": 1440,
+    "full_h": 980
+  },
+  {
+    "id": "47-vermont-red-barn",
+    "src": "assets/art/47-vermont-red-barn.webp",
+    "thumb": "assets/thumbs/47-vermont-red-barn.webp",
+    "width": 1440,
+    "height": 1920,
+    "full_w": 1350,
+    "full_h": 1800
+  },
+  {
+    "id": "48-sam-elliott-portrait",
+    "src": "assets/art/48-sam-elliott-portrait.webp",
+    "thumb": "assets/thumbs/48-sam-elliott-portrait.webp",
+    "width": 1440,
+    "height": 1920,
+    "full_w": 1350,
+    "full_h": 1800
+  },
+  {
+    "id": "49-chris-first-place-mandarin-exhibition",
+    "src": "assets/art/49-chris-first-place-mandarin-exhibition.webp",
+    "thumb": "assets/thumbs/49-chris-first-place-mandarin-exhibition.webp",
+    "width": 1440,
+    "height": 1080,
+    "full_w": 1440,
+    "full_h": 1080
+  },
+  {
+    "id": "50-historic-mandarin-house",
+    "src": "assets/art/50-historic-mandarin-house.webp",
+    "thumb": "assets/thumbs/50-historic-mandarin-house.webp",
+    "width": 1440,
+    "height": 1083,
+    "full_w": 1440,
+    "full_h": 1083
+  },
+  {
+    "id": "51-bridge-at-the-green-covered-bridge-vermont",
+    "src": "assets/art/51-bridge-at-the-green-covered-bridge-vermont.webp",
+    "thumb": "assets/thumbs/51-bridge-at-the-green-covered-bridge-vermont.webp",
+    "width": 1440,
+    "height": 1080,
+    "full_w": 1440,
+    "full_h": 1080
+  },
+  {
+    "id": "52-coleman-house-mandarin-plein-air",
+    "src": "assets/art/52-coleman-house-mandarin-plein-air.webp",
+    "thumb": "assets/thumbs/52-coleman-house-mandarin-plein-air.webp",
+    "width": 1440,
+    "height": 1063,
+    "full_w": 1440,
+    "full_h": 1063
+  },
+  {
+    "id": "53-brown-house-st-johns-river-plein-air",
+    "src": "assets/art/53-brown-house-st-johns-river-plein-air.webp",
+    "thumb": "assets/thumbs/53-brown-house-st-johns-river-plein-air.webp",
+    "width": 1204,
+    "height": 900,
+    "full_w": 1204,
+    "full_h": 900
+  },
+  {
+    "id": "54-st-patricks-oneida-ny",
+    "src": "assets/art/54-st-patricks-oneida-ny.webp",
+    "thumb": "assets/thumbs/54-st-patricks-oneida-ny.webp",
+    "width": 1440,
+    "height": 1920,
+    "full_w": 1350,
+    "full_h": 1800
+  },
+  {
+    "id": "55-joseph-zbukvic-workshop-with-fellow-artists",
+    "src": "assets/art/55-joseph-zbukvic-workshop-with-fellow-artists.webp",
+    "thumb": "assets/thumbs/55-joseph-zbukvic-workshop-with-fellow-artists.webp",
+    "width": 1440,
+    "height": 1080,
+    "full_w": 1440,
+    "full_h": 1080
+  },
+  {
+    "id": "56-joseph-zbukvic-workshop-group",
+    "src": "assets/art/56-joseph-zbukvic-workshop-group.webp",
+    "thumb": "assets/thumbs/56-joseph-zbukvic-workshop-group.webp",
+    "width": 1440,
+    "height": 1085,
+    "full_w": 1440,
+    "full_h": 1085
+  },
+  {
+    "id": "57-rockport-massachusetts",
+    "src": "assets/art/57-rockport-massachusetts.webp",
+    "thumb": "assets/thumbs/57-rockport-massachusetts.webp",
+    "width": 1440,
+    "height": 1070,
+    "full_w": 1440,
+    "full_h": 1070
+  },
+  {
+    "id": "58-cummer-oak",
+    "src": "assets/art/58-cummer-oak.webp",
+    "thumb": "assets/thumbs/58-cummer-oak.webp",
+    "width": 1440,
+    "height": 1055,
+    "full_w": 1440,
+    "full_h": 1055
+  }
+]

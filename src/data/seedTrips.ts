@@ -1,0 +1,86 @@
+import type { Trip } from "../types";
+
+export const SEED_TRIPS: Trip[] = [
+  {
+    id: "trip-europe",
+    title: "European Sketchbooks — Venice, Vienna & Rome",
+    destination: "Venice, Vienna, Rome, Madrid & Paris",
+    dates: "Sketchbook years, gathered 2025–2026",
+    companions: "Family travels and later studio returns",
+    story:
+      "These pages gather the European cities Chris kept returning to with a fountain pen and a travel palette: Vienna City Hall in a Luchetti lay-flat book, Venice’s Santa Maria della Salute painted loose on purpose, the Trevi Fountain given as a gift, Notre-Dame de Paris, and the Metropolis Building in Madrid. The through-line is the same as his teaching: stay loose, leave the paper as light, and let the city keep its weather.",
+    photoIds: [
+      "02-vienna-city-hall-sketch",
+      "03-venice-sketchbook-spread",
+      "17-santa-maria-della-salute-venice-loose",
+      "33-santa-maria-della-salute-venice-watercolor",
+      "37-trevi-fountain-rome",
+      "30-notre-dame-de-paris",
+      "14-metropolis-building-madrid-watercolor",
+      "08-pompeii-basilica",
+    ],
+    extraPhotos: [],
+    voiceNotes: [],
+    source: "seed",
+  },
+  {
+    id: "trip-gulf",
+    title: "Louisiana & Gulf Coast — Mandeville Marina",
+    destination: "Mandeville, Louisiana & the Gulf Coast",
+    dates: "November 2026 sketchbook visit",
+    companions: "A return toward LSU country and Gulf light",
+    story:
+      "Mandeville Marina became a playground for the Luchetti lay-flat sketchbook — pen and ink on one page, watercolor on the next. Emerald Seas, the lighthouse boats, and the working harbor sit beside Atkinson Hall at LSU, where Chris later helped inaugurate the James Turner Sketch Bootcamp. Louisiana is both alma mater and tidewater.",
+    photoIds: [
+      "05-mandeville-marina-pen-and-ink",
+      "06-mandeville-marina-boats-with-lighthouse",
+      "07-emerald-seas-mandeville-marina",
+      "20-atkinson-hall-lsu",
+      "21-chris-speaking-lsu-sketch-bootcamp",
+    ],
+    extraPhotos: [],
+    voiceNotes: [],
+    source: "seed",
+  },
+  {
+    id: "trip-first-coast",
+    title: "First Coast & St. Augustine",
+    destination: "Jacksonville, Mayport, Mandarin & St. Augustine",
+    dates: "Plein air seasons, 2025–2026",
+    companions: "First Coast Plein Air Painters, Urban Sketchers Jacksonville",
+    story:
+      "Home water. Mayport shrimp boats, the stranded sailboat Well Grounded, Ortega Marina, the Cummer Oak, historic Mandarin houses, and the Lightner Museum exhibition in St. Augustine. These are the paintings of a man who still walks his own city with a pochade box, raising a brush for a fishing village that continues to pose.",
+    photoIds: [
+      "13-mayport-shrimp-boat",
+      "32-well-grounded-stranded-sailboat",
+      "35-chris-at-ortega-marina-with-sketch",
+      "58-cummer-oak",
+      "52-coleman-house-mandarin-plein-air",
+      "53-brown-house-st-johns-river-plein-air",
+      "50-historic-mandarin-house",
+      "36-nature-at-its-best-cabin-plein-air",
+      "29-seen-better-days-tall-ship",
+    ],
+    extraPhotos: [],
+    voiceNotes: [],
+    source: "seed",
+  },
+  {
+    id: "trip-mystic",
+    title: "Mystic Seaport & Maritime Light",
+    destination: "Mystic, Connecticut",
+    dates: "Summer 2026",
+    companions: "Painted with marine artist Russ Kramer; shared later with Haskell Sketchers",
+    story:
+      "Mystic Seaport, the Charles W. Morgan, and a plein-air watercolor made beside one of the world’s leading marine artists. Chris brought the memory home to the lunch-hour sketchers, because a good harbor is worth drawing twice.",
+    photoIds: [
+      "25-mystic-seaport-sketch",
+      "26-mystic-seaport-plein-air",
+      "27-mystic-seaport-watercolor",
+      "28-charles-w-morgan-mystic",
+    ],
+    extraPhotos: [],
+    voiceNotes: [],
+    source: "seed",
+  },
+];
